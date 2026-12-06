@@ -1,10 +1,14 @@
 # Joshua Setiawan — Portfolio
 
-A production-grade personal portfolio for **Joshua Setiawan**, built with the Next.js App Router. It pairs an immersive, motion-rich front end with a disciplined content model, first-class accessibility, and SEO that is correct by construction.
+**Projects, writing, and an evolving record of things I build.**
 
-> **Live data, real motion, no fluff.** An interactive 3D hero, GSAP scroll storytelling, an MDX blog, and a GitHub dashboard fed straight from the GitHub API — all reduced-motion aware and WCAG 2.2 AA compliant.
+A personal portfolio built with Next.js, React, and TypeScript. It combines project case studies, an MDX blog, a GitHub dashboard, and a Three.js hero, with light/dark themes and reduced-motion controls.
 
----
+[Run locally](#getting-started) · [Edit content](#editing-content) · [Deployment](#build--deploy) · [Project overview](docs/project-overview.md)
+
+## Before publishing
+
+Replace seeded content using the [content checklist](docs/CONTENT-CHECKLIST.md), set the public site URL, and connect an email service if you need contact-form delivery. The current contact action validates submissions and returns a success message without sending mail.
 
 ## Highlights
 
@@ -14,7 +18,7 @@ A production-grade personal portfolio for **Joshua Setiawan**, built with the Ne
 - **Dark / light theming** — `next-themes` with a dark default, driven by Tailwind v4 CSS-first `@theme` tokens.
 - **MDX blog** — authored in `src/content/blog/*.mdx`, compiled and validated by [Velite](https://velite.js.org) into a typed `.velite` output, rendered through a controlled MDX component registry.
 - **Live GitHub dashboard** — profile, top repositories, language distribution, and recent activity fetched server-side with ISR (hourly revalidation), no client-side data layer required.
-- **Accessible & SEO-correct** — WCAG 2.2 AA, centralized metadata, dynamic Open Graph images, static + dynamic sitemap, robots, web manifest, and JSON-LD.
+- **Accessibility and metadata** — reduced-motion controls, centralized metadata, dynamic Open Graph images, static + dynamic sitemap, robots, web manifest, and JSON-LD.
 
 For the full technology breakdown and rationale see **[`docs/tech-stack.md`](docs/tech-stack.md)**; for the architecture and page map see **[`docs/project-overview.md`](docs/project-overview.md)**.
 
@@ -165,8 +169,8 @@ For step-by-step deployment guidance and the pre-launch sign-off, see **[`docs/d
 
 ## Quality
 
-- `typecheck`, `lint`, `format:check`, and `build` all pass.
-- **Accessibility:** WCAG 2.2 AA (including corrected light-theme contrast).
+- Run `pnpm check` to evaluate type checking, lint, formatting, and the build for your checkout.
+- **Accessibility:** reduced-motion controls and theme contrast work are included; conformance needs testing against the final content and deployment.
 - **SEO:** centralized metadata, dynamic OG images, static + dynamic sitemap, robots, manifest, JSON-LD.
 - **Performance:** `next/image` (AVIF/WebP), `next/font`, ISR for GitHub data, and code-split 3D/GSAP off the critical path.
 
@@ -174,4 +178,4 @@ For step-by-step deployment guidance and the pre-launch sign-off, see **[`docs/d
 
 ## License
 
-_License: TBD — add a `LICENSE` file before publishing._
+No standalone license is included in this snapshot. Contact the owner before reusing the project beyond the permissions provided by GitHub.
