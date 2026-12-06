@@ -1,6 +1,16 @@
-# Joshua Setiawan — Portfolio
+<div align="center">
+
+# 💼 Joshua Setiawan — Portfolio
 
 **Projects, writing, and an evolving record of things I build.**
+
+![Next.js 16](https://img.shields.io/badge/Next.js-16-111827?style=flat&logo=nextdotjs&logoColor=white)
+![React 19](https://img.shields.io/badge/React-19-149ECA?style=flat&logo=react&logoColor=white)
+![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat&logo=typescript&logoColor=white)
+
+</div>
+
+---
 
 A personal portfolio built with Next.js, React, and TypeScript. It combines project case studies, an MDX blog, a GitHub dashboard, and a Three.js hero, with light/dark themes and reduced-motion controls.
 
